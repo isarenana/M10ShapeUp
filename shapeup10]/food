@@ -1,0 +1,11 @@
+<script>start("/Users/z/Shape up 4/shape_up_doc/images/food/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("breakfast_bad.jpg","breakfast_bad.jpg",0,13777,"13.5 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("breakfast_good.jpg","breakfast_good.jpg",0,7108,"6.9 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("desert_bad.jpg","desert_bad.jpg",0,11708,"11.4 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("desert_good.jpg","desert_good.jpg",0,6087,"5.9 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("dinner_bad.jpg","dinner_bad.jpg",0,12240,"12.0 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("dinner_good.jpg","dinner_good.jpg",0,9532,"9.3 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("healthy_food.jpg","healthy_food.jpg",0,8267,"8.1 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("lunch_bad.jpg","lunch_bad.jpg",0,8184,"8.0 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
+<script>addRow("lunch_good.jpg","lunch_good.jpg",0,11078,"10.8 kB",1760133536,"10/10/25, 2:58:56 PM");</script>
